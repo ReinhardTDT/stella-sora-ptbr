@@ -1,6 +1,6 @@
 # Stella Sora em português — resumo simples
 
-Atualizado em 16/12/2026. Pacote atual: versão 0.17.0 (release v17).
+Atualizado em 16/12/2026. Pacote atual: versão 0.20.0 (release v20).
 
 ## O que é isto
 
@@ -10,14 +10,15 @@ Se não gostar, dá para restaurar — os arquivos originais voltam exatamente c
 
 ## Quanto já foi traduzido
 
-- Textos das tabelas do jogo: 24.398 de 57.181 (cerca de 43%).
-- Arquivos completos: 56 de 255.
+- Textos das tabelas do jogo: 28.669 de 57.181 (cerca de 50%).
+- Arquivos completos: 59 de 255.
 - Imagens com texto: 228 placas de títulos já refeitas em português (de cerca de 629 no total).
 
 ## O que já está em português
 
 - **Telas e menus do jogo** — toda a interface principal (botões, configurações, loja, missões, avisos).
 - **Talentos** dos personagens — todos, com descrições de efeitos.
+- **Habilidades principais e de suporte** dos personagens — descrições completas.
 - **Conquistas** — todas.
 - **Correio do jogo** — todos os modelos de mensagem (recompensas, avisos de expiração, pesquisas).
 - **Fichas dos personagens** — aniversário, afiliação, endereço, experiência, arma e tarifa de cada um.
@@ -31,7 +32,7 @@ Se não gostar, dá para restaurar — os arquivos originais voltam exatamente c
 
 ## O que ainda falta
 
-- **Habilidades dos personagens** e os **Potential** (ainda nos arquivos grandes de skills).
+- **As habilidades dos personagens** (arquivo Skill) e os **Potential**.
 - **Itens** — nomes e descrições (é a maior pendência: 4.605 textos).
 - **Histórias e diálogos principais** — textos de história/plot e as falas dentro dos scripts do jogo (Lua). É uma parte grande.
 - **Conteúdo e descrições de arquivo dos personagens** (histórico, textos de arquivo).
