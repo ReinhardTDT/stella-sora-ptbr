@@ -1,6 +1,6 @@
 # Stella Sora em português — resumo simples
 
-Atualizado em 16/12/2026. Pacote atual: versão 0.21.0 (release v21).
+Atualizado em 16/12/2026. Pacote atual: versão 0.23.0 (release v23).
 
 ## O que é isto
 
@@ -10,7 +10,7 @@ Se não gostar, dá para restaurar — os arquivos originais voltam exatamente c
 
 ## Quanto já foi traduzido
 
-- Textos das tabelas do jogo: 29.486 de 57.181 (cerca de 52%).
+- Textos das tabelas do jogo: 29.762 de 57.181 (cerca de 52%).
 - Arquivos completos: 59 de 255.
 - Imagens com texto: 228 placas de títulos já refeitas em português (de cerca de 629 no total).
 
