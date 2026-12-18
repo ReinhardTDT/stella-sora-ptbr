@@ -4,7 +4,7 @@ Tradução para Português (Brasil) do **Stella Sora** (versão global/Steam), d
 
 ## Status
 
-Atualizado em 16/12/2026 (pacote 0.23.0): 29.762 de 57.181 textos das tabelas já em pt-BR (cerca de 52%) — menus, talentos, conquistas, correio, fichas de personagem, níveis de atividade e 228 títulos em imagem. Detalhes do que já foi e do que falta, em linguagem simples: [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
+Atualizado em 18/12/2026 (pacote 0.34.0): **100% dos textos** em pt-BR — 57.181/57.181 das tabelas do jogo e 70.038/70.038 dos diálogos em Lua (1.046 arquivos), mais 228 títulos em imagem. Detalhes em linguagem simples: [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
 
 ## Como instalar
 
