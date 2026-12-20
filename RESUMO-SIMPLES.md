@@ -1,6 +1,6 @@
 # Stella Sora em português — resumo simples
 
-Atualizado em 18/12/2026. Pacote atual: versão 0.35.0 (release 2026.12.18-v2).
+Atualizado em 18/12/2026. Pacote atual: versão 0.51.0 (release 2026.12.18-v2).
 
 ## O que é isto
 
@@ -53,4 +53,6 @@ Se não gostar, dá para restaurar — os arquivos originais voltam exatamente c
 - No jogo real, só a primeira versão foi confirmada por capturas de tela até agora.
 - Nomes próprios (personagens, lugares, guildas) foram mantidos como no original, de propósito.
 
-Atualizacao 18/12/2026: tabelas de texto e dialogos em Lua em 100%; pack 0.35.0 ("Concessao" virou "Passe"); releases 2026.12.18-v1 e v2 publicadas. Restam ~401 texturas com texto embutido.
+Atualizacao 18/12/2026: tabelas de texto e dialogos em Lua em 100%; pack 0.51.0 ("Concessao" virou "Passe"); releases 2026.12.18-v1 e v2 publicadas. Restam ~401 texturas com texto embutido.
+
+Atualizacao 20/12/2026: causa do Heartlink resolvida - identificadores de camada de UI ("UI Top", " UI Video") do AllEnum.lua tinham sido traduzidos e quebravam a abertura do convite; revertidos. Pack 0.51.0 publicado.
