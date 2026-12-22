@@ -4,7 +4,7 @@ Tradução para Português (Brasil) do **Stella Sora** (versão global/Steam), d
 
 ## Status
 
-Atualizado em 18/12/2026 (pacote 0.35.0): **100% dos textos** em pt-BR — 57.181/57.181 das tabelas do jogo e 70.038/70.038 dos diálogos em Lua (1.046 arquivos), mais 228 títulos em imagem. Termo do passe renomeado: "Concessão" agora é "Passe". Detalhes em [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
+Atualizado em 22/12/2026 (pacote 0.52.0): tradução realinhada à versão **2.3.0** do jogo — todos os textos novos da atualização (tabelas do jogo e diálogos em Lua) traduzidos em pt-BR. Texto em imagem pendente de refazer sobre os bundles novos. Detalhes em [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
 
 ## Como instalar
 

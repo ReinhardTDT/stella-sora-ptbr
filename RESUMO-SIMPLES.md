@@ -56,3 +56,5 @@ Se não gostar, dá para restaurar — os arquivos originais voltam exatamente c
 Atualizacao 18/12/2026: tabelas de texto e dialogos em Lua em 100%; pack 0.51.0 ("Concessao" virou "Passe"); releases 2026.12.18-v1 e v2 publicadas. Restam ~401 texturas com texto embutido.
 
 Atualizacao 20/12/2026: causa do Heartlink resolvida - identificadores de camada de UI ("UI Top", " UI Video") do AllEnum.lua tinham sido traduzidos e quebravam a abertura do convite; revertidos. Pack 0.51.0 publicado.
+
+Atualizacao 22/12/2026: o jogo foi atualizado para a versão 2.3.0. Os textos novos dessa atualização (história do evento 15, itens e habilidades novos etc.) foram traduzidos e o pack 0.52.0 foi aplicado no jogo. As imagens com texto ficaram de fora desta vez porque o jogo reescreveu todos os bundles de ícones na atualização; elas serão refeitas a partir dos bundles novos.
