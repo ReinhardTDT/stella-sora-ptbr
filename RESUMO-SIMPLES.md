@@ -58,3 +58,5 @@ Atualizacao 18/12/2026: tabelas de texto e dialogos em Lua em 100%; pack 0.51.0 
 Atualizacao 20/12/2026: causa do Heartlink resolvida - identificadores de camada de UI ("UI Top", " UI Video") do AllEnum.lua tinham sido traduzidos e quebravam a abertura do convite; revertidos. Pack 0.51.0 publicado.
 
 Atualizacao 22/12/2026: o jogo foi atualizado para a versão 2.3.0. Os textos novos dessa atualização (história do evento 15, itens e habilidades novos etc.) foram traduzidos e o pack 0.52.0 foi aplicado no jogo. As imagens com texto ficaram de fora desta vez porque o jogo reescreveu todos os bundles de ícones na atualização; elas serão refeitas a partir dos bundles novos.
+
+Atualizacao 26/12/2026: hotfix de recursos 158 do jogo absorvido (pack reaplicado sobre a base nova); rótulos "Configurações" (botão da barra) viraram "Opções" e "Seleção Automática" virou "Automático". Pack 0.52.2 na release 2026.12.26-v1.

@@ -4,7 +4,7 @@ Tradução para Português (Brasil) do **Stella Sora** (versão global/Steam), d
 
 ## Status
 
-Atualizado em 22/12/2026 (pacote 0.52.0): tradução realinhada à versão **2.3.0** do jogo — todos os textos novos da atualização (tabelas do jogo e diálogos em Lua) traduzidos em pt-BR. Texto em imagem pendente de refazer sobre os bundles novos. Detalhes em [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
+Atualizado em 26/12/2026 (pacote 0.52.2): tradução realinhada à versão **2.3.0** do jogo e ao hotfix de recursos 158 — todos os textos novos traduzidos em pt-BR, com os rótulos "Opções" e "Automático" corrigidos. Texto em imagem pendente de refazer sobre os bundles novos. Detalhes em [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
 
 ## Como instalar
 
