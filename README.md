@@ -63,7 +63,13 @@ O Hub não substitui o launcher oficial/Steam nem os downloads internos do jogo.
 
 Textos extraídos dos arquivos do próprio jogo (`data.arcx`/`lua.arcx`), traduzidos de inglês para pt-BR com glossário próprio (Monólitos, Discos, Vigor; Trekker/Nova/Tyrant mantidos) e tags/placeholders preservados.
 
-## 07 / SUPORTE, DOAÇÃO E DIREITOS
+## 07 / ARTE
+
+Arte oficial do jogo (header da loja, em tamanho contido).
+
+<p align="center"><img src="./assets/header.jpg" alt="Stella Sora — arte oficial" width="640" /></p>
+
+## 08 / SUPORTE, DOAÇÃO E DIREITOS
 
 Relate problemas nas [Issues](https://github.com/ReinhardTDT/stella-sora-ptbr/issues). Informe a plataforma, a versão do jogo e do Hub, os passos e a mensagem de erro. Em problemas de tradução, inclua a tela e o texto observado. Remova informações pessoais antes de enviar registros.
 
