@@ -62,3 +62,5 @@ Atualizacao 22/12/2026: o jogo foi atualizado para a versão 2.3.0. Os textos no
 Atualizacao 26/12/2026: hotfix de recursos 158 do jogo absorvido (pack reaplicado sobre a base nova); rótulos "Configurações" (botão da barra) viraram "Opções" e "Seleção Automática" virou "Automático". Pack 0.52.2 na release 2026.12.26-v1.
 
 Atualizacao 28/12/2026: investigar recompensas diarias/semanais que nao coletam — confirmado que o problema tambem acontece com o jogo 100% oficial em ingles (bug da propria atualizacao 158 do jogo, nao da traducao). Pack 0.52.2 reaplicado sobre a base oficial; release 2026.12.28-v1 registrada.
+
+Atualizacao 31/12/2026: a atualizacao 160 do jogo (2.3.1) corrigiu a coleta de recompensas. Textos novos/alterados dela traduzidos (14 de tabelas + 5 de dialogo) e pack 0.53.0 publicado (release 2026.12.31-v1), com o erro conhecido de "Patch file verification failed" resolvido pelo procedimento padrao (base oficial + mani/fv alinhados, jogo atualiza, reaplica o pack).

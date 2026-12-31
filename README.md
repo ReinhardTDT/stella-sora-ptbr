@@ -13,14 +13,16 @@
 
 Stella Sora PT-BR é a tradução para português brasileiro de **Stella Sora** — Versão global (Steam), mantida por **Reinhard** e distribuída pelo [Gacha Translation Hub](https://github.com/ReinhardTDT/gacha-translation-hub). Menus, interface e textos do jogo em pt-BR, preservando tags, placeholders e formatação do original.
 
+Atualizado em 31/12/2026 (pacote 0.53.0): tradução realinhada à build **2.3.1.160** — a coleta de recompensas diárias/semanais voltou com a correção oficial da 160. Texto em imagem pendente de refazer sobre os bundles novos. Detalhes em [RESUMO-SIMPLES.md](RESUMO-SIMPLES.md).
+
 Projeto gratuito, independente e não oficial, sem afiliação, patrocínio ou endosso de Manjuu / Yostar. A tradução recebe revisões e complementos; atualizações do jogo podem acrescentar textos ainda sem tradução.
 
 ## 02 / STATUS DA TRADUÇÃO
 
 | | |
 |---|---|
-| **Versão atual** | [2026.12.28-v1](https://github.com/ReinhardTDT/stella-sora-ptbr/releases/latest) · 28/12/2026 |
-| **Textos traduzidos** | **127.217** textos traduzidos · tabelas e diálogos 100% |
+| **Versão atual** | [2026.12.31-v1](https://github.com/ReinhardTDT/stella-sora-ptbr/releases/latest) · 31/12/2026 |
+| **Textos traduzidos** | **134.055** textos traduzidos · tabelas e diálogos 100% |
 | **Plataforma** | Versão global (Steam) |
 | **Desenvolvedora** | Manjuu / Yostar |
 
@@ -36,7 +38,7 @@ Arquivos da Release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe
 2. Atualize Stella Sora pelo launcher oficial/Steam, conclua os downloads internos e **feche o jogo**.
 3. Abra o Hub, selecione **Stella Sora** e clique em **Instalar tradução**. Na primeira instalação aparece um aviso de responsabilidade: marque o aceite e confirme — ele vale para este jogo e não volta a aparecer.
 4. O Hub baixa a Release atual, confere o SHA-256, guarda backup dos arquivos originais e aplica a tradução.
-5. Atualizado em 26/12/2026: tradução realinhada à versão 2.3.0 do jogo e ao hotfix de recursos 158, com os rótulos “Opções” e “Automático” corrigidos. Texto em imagem pendente de refazer sobre os bundles novos.
+5. Atualizado em 31/12/2026: tradução realinhada à build 2.3.1.160, que corrigiu a coleta de recompensas diárias/semanais. Texto em imagem pendente de refazer sobre os bundles novos.
 6. Abra o jogo pela Steam normalmente. Os textos traduzidos aparecem no lugar do inglês (o cliente global não tem idioma pt-BR próprio).
 
 Nenhuma tradução é baixada ou instalada sem confirmação. Para desfazer, use **Restaurar** no cartão do jogo no Hub.
